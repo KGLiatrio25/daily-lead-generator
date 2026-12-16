@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 05:00:56.648181",
+  "generated_at": "2026-12-16 20:13:28.004330",
   "top_10_companies": [
     {
       "rank": 1,
@@ -74,12 +74,12 @@
         {
           "company": "3M",
           "liatrio_service_area": "DevOps & Platform Engineering",
-          "headline": "OpenTelemetry Collector on Kubernetes: 12 Steps, 80 Min - shattered.io",
-          "source": "shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVnpDbGpSS2gwNVdvZ1VBaUtCbm1FNkw5NTQ0cEZpT0lPRW5qaGFSeFNleDNqdmFtMTN6aWIxTE5XMERWQlgwQmltdFc2c19tV3o4VVp2Ymg4c1l3UXBOa0lJSVdWZk5nSDl0bXM2VlZXekVXb0V6YmxiYnVqSjVaM1JNVG1GX0J2Yk9iODM4dkYyNWRkU2tENExpVXdhYUVIZ1l3WF9VYXN1QQ?oc=5",
-          "published": "Sat, 28 Nov 2026 08:00:00 GMT",
+          "headline": "The Rise of Platform Engineering in Government - GovCIO Media & Research",
+          "source": "GovCIO Media & Research",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14UFpkV0p2WEpPVllheUFRdDhpLU9GZWlhem1waGRtc3JCaWdtNXlCZWE2aW1qblMzcTdxenF3bEcwUTIxcUNITnJQcldYakZyYkFBaFRkSTlHNXEzdkljWElKSm9tUDUyVTJCRkgwSmVrZ3Jhb1Fqa1VmRQ?oc=5",
+          "published": "Mon, 08 Jun 2026 07:00:00 GMT",
           "relevance_score": 1,
-          "matched_keywords": "Kubernetes",
+          "matched_keywords": "platform engineering",
           "outreach_angle": "Liatrio builds internal developer platforms that accelerate delivery. Offer a DevOps maturity assessment.",
           "company_rank": 1,
           "company_total_score": 19.5
@@ -87,12 +87,12 @@
         {
           "company": "3M",
           "liatrio_service_area": "DevOps & Platform Engineering",
-          "headline": "The Rise of Platform Engineering in Government - GovCIO Media & Research",
-          "source": "GovCIO Media & Research",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14UFpkV0p2WEpPVllheUFRdDhpLU9GZWlhem1waGRtc3JCaWdtNXlCZWE2aW1qblMzcTdxenF3bEcwUTIxcUNITnJQcldYakZyYkFBaFRkSTlHNXEzdkljWElKSm9tUDUyVTJCRkgwSmVrZ3Jhb1Fqa1VmRQ?oc=5",
-          "published": "Mon, 08 Jun 2026 07:00:00 GMT",
+          "headline": "OpenTelemetry Collector on Kubernetes: 12 Steps, 80 Min - shattered.io",
+          "source": "shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVnpDbGpSS2gwNVdvZ1VBaUtCbm1FNkw5NTQ0cEZpT0lPRW5qaGFSeFNleDNqdmFtMTN6aWIxTE5XMERWQlgwQmltdFc2c19tV3o4VVp2Ymg4c1l3UXBOa0lJSVdWZk5nSDl0bXM2VlZXekVXb0V6YmxiYnVqSjVaM1JNVG1GX0J2Yk9iODM4dkYyNWRkU2tENExpVXdhYUVIZ1l3WF9VYXN1QQ?oc=5",
+          "published": "Sat, 28 Nov 2026 08:00:00 GMT",
           "relevance_score": 1,
-          "matched_keywords": "platform engineering",
+          "matched_keywords": "Kubernetes",
           "outreach_angle": "Liatrio builds internal developer platforms that accelerate delivery. Offer a DevOps maturity assessment.",
           "company_rank": 1,
           "company_total_score": 19.5
@@ -231,6 +231,169 @@
     },
     {
       "rank": 2,
+      "company": "General Dynamics",
+      "total_score": 14.5,
+      "leads": [
+        {
+          "company": "General Dynamics",
+          "liatrio_service_area": "Enterprise AI",
+          "headline": "General Dynamics taps Primordial to build AI assistant for combat vehicle crews - Breaking Defense",
+          "source": "Breaking Defense",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONllkc0lCR0M3eC1rcXRNajhNMEpMNk1fdk5WZ2dDRElaSzFrb3hVV1dTUVJKd1NfdHdvYl9kZWRKMG1UdDBHZGJOclVRblgtR1l3aUNCaEl6ZUtESlMyeWhGbzhJV2VPWXdwQlVLYndXWV9MeEZraVpYNEJ6WG0yMm9USVhlTXppdlFOS054VmQ1OHU5U3NUZjBrYWptYWpVVzBDby13aWNPSEY1bmVYdzVrQVZvMTA?oc=5",
+          "published": "Wed, 07 Oct 2026 07:00:00 GMT",
+          "relevance_score": 1.5,
+          "matched_keywords": "AI assistant",
+          "outreach_angle": "Liatrio helps enterprises move from AI pilots to production-scale AI. Offer an AI Strategy Session.",
+          "company_rank": 2,
+          "company_total_score": 14.5
+        },
+        {
+          "company": "General Dynamics",
+          "liatrio_service_area": "Security & Compliance",
+          "headline": "GDIT taps AppGate zero trust technology to strengthen federal cyber resilience and secure interagency access - Industrial Cyber",
+          "source": "Industrial Cyber",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS2w2WkNnNDkzWjBhX09XWmwxdnk2Q0Q0VDM2cllKOUV6TDhPejNlTExLNXBZTDU2cFZFV2pEOEp5aS1La0c5RzhBRExwaWRSeGNUNklmd1ZpbHhHZ0NmUXpMaHdRcmc2cnlrVzFMMTJ2TjFvXzMxZ3VMVXFNUnNYSFJRLVY2ZFNLRTFyWC1FbFJPVmZLWXB2Z2dGU2lfX2V2em1Bck0zaTdJUng3eHZ3WGJaTVBmUHRqTVpIRHlzdmRNMkJrWW5Qd3dVempmNEN4eTZISDB0YWg?oc=5",
+          "published": "Tue, 03 Nov 2026 08:00:00 GMT",
+          "relevance_score": 1.5,
+          "matched_keywords": "zero trust",
+          "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
+          "company_rank": 2,
+          "company_total_score": 14.5
+        },
+        {
+          "company": "General Dynamics",
+          "liatrio_service_area": "Security & Compliance",
+          "headline": "GDIT Launches Everest Zero Trust Portfolio for Government IT and Defense Systems - Homeland Security Today",
+          "source": "Homeland Security Today",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV0pfUVhrajBsRERTeEg4X0d2c1VKM1lyZDdsWWtfMlBXRk1BSkVZTThiejBRcjFaWURlTzFtLS1RVHhIdHFPZVhCMEdHZF9HMnI5Tm53ZjUxdTBEZUlzRU5mR2psZVYyR1lSbmxESGtaSlhNN3Z2SlNJZWpGdzZORHAtMVlXUTVYSmV6S1dQUTkyOFVENEJIRlgwWEpuMHJaYUVwRG1Xd1BuYVpUQktVMlJoUVQ4RVdMaVdwT3pDbHdHdEhTeGc?oc=5",
+          "published": "Wed, 09 Sep 2026 07:00:00 GMT",
+          "relevance_score": 1.5,
+          "matched_keywords": "zero trust",
+          "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
+          "company_rank": 2,
+          "company_total_score": 14.5
+        },
+        {
+          "company": "General Dynamics",
+          "liatrio_service_area": "Digital Transformation",
+          "headline": "General Dynamics Appoints Amy Johnson as President of GDIT, Bringing 27 Years of Aerospace, Defense and Technology Leadership - https://hrtoday.in/",
+          "source": "https://hrtoday.in/",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM1R5R2lMTFF4MVdueURNYlowWk84ZWtjZFFtZGVhZS1pd0NtcTNCNnoyOU52eGZtaTRyR2RUTk1rUlBQTTBHQklPSkZ5cUpOQWxCSGZZSmExdkVUQ0lzWFEzVEREc1RfVjVqeURyYUdveUpONEpLbGRzWk5LbUptaUotd1NmYWJCZ2ctY0JHSmgwN09LNnRrQXdTY011eGhKRHJkWGpOVm9VZThibGkwbTQyRUVOc0pwbVUyc21hQXNCQ0NFSzVVcThORUxIMVB2T0xrbnBCVHlGWUE?oc=5",
+          "published": "Mon, 26 Oct 2026 03:51:28 GMT",
+          "relevance_score": 1.5,
+          "matched_keywords": "technology leadership",
+          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
+          "company_rank": 2,
+          "company_total_score": 14.5
+        },
+        {
+          "company": "General Dynamics",
+          "liatrio_service_area": "Digital Transformation",
+          "headline": "General Dynamics wins $922 million contract for CENTCOM IT modernization - Breaking Defense",
+          "source": "Breaking Defense",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQTRRbGpyN1JrZnE2cXNRanQyYUV6V3FZSHJrb1ViS053akg5cThSbmFwbkFXS0pzVFJ4RGF4ZkJiR1Vqemt2Tjdtbmd4TW9LOXVCREpkSGppbHVFNWlDZTgwbUxpNko2dEIxQlF4WmdsQXRRQmJsRkszMDV4b2pPUlV6UVI0RGFZM1RFa1JkRW9EZTZUMUtQcGNrQUZFVmpkNm1BRGFnS3BfMFl3?oc=5",
+          "published": "Fri, 29 Mar 2024 07:00:00 GMT",
+          "relevance_score": 1.5,
+          "matched_keywords": "IT modernization",
+          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
+          "company_rank": 2,
+          "company_total_score": 14.5
+        },
+        {
+          "company": "General Dynamics",
+          "liatrio_service_area": "Cloud Migration",
+          "headline": "Accenture touts $127M Army cloud migration award - Washington Technology",
+          "source": "Washington Technology",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWUsyRDF3R3g2VFlDekFzWEUxZ3NUeU0wSU16Tm1VWlBpQnJWQjZKSzVES0NGNkowZFVkanJIOXpDNzBYQVJ5N1U3RHdGZEQzTXVpUklJSTRFeXJkcjVnd2NQdGdSbXhyZWxTNUw3aGJkQTVMYks2ZDktUWRwQlItWlg5aVJoNS1zY1VtTXdXZHpUNmxrdE4xY29CaUFmbmtaZlBwU3l5enItSDJ3eDFJ?oc=5",
+          "published": "Tue, 07 May 2024 07:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "cloud migration",
+          "outreach_angle": "Liatrio designs AI-ready cloud platforms. Offer a cloud migration assessment.",
+          "company_rank": 2,
+          "company_total_score": 14.5
+        },
+        {
+          "company": "General Dynamics",
+          "liatrio_service_area": "Security & Compliance",
+          "headline": "GDIT Launches Zero Trust Solutions for Government IT Systems - Security Info Watch",
+          "source": "Security Info Watch",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZ295WkhQMjRKczZ6MFpaMHhIcG1kaDluZ3dTemI1TkhBNTB5QVAteDhvS2V3TzNsXzVCYy1EMGdSazZoYnRZV01qUW0xeS1nYWl3ZF9RSG9ud3hyUnZoa0dNb2FCbDFlV1JQNGpEZEJlSGN1YUpGLWtwX2RpcXV6RmViOXdkN005aUhaWmVBWk00OWVmVHZ2RW9hWk5jTEhtUXFIU05xM2pNQ3d6Qko1dVBMdXNWVi1WNWxSUDBzWl8xSm5jQXduTUdnaTZwaFlWeGlfVkNn?oc=5",
+          "published": "Mon, 14 Sep 2026 07:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "zero trust",
+          "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
+          "company_rank": 2,
+          "company_total_score": 14.5
+        },
+        {
+          "company": "General Dynamics",
+          "liatrio_service_area": "Security & Compliance",
+          "headline": "GDIT Debuts Everest Zero Trust Offerings for Government IT - ExecutiveBiz",
+          "source": "ExecutiveBiz",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VWHBGLTVtZGxFbFdqSnItbW1VZ3dZRFNDYXZWREJLREFKbTRCeFhxU2FpdUpINTQ5QzQ1NmU2Wl9lLVZxUWprTTl2NEhrQVBTbTNDMlJqcE9oTTlGOEYzb3JQelpwaXIwX1dBVHRaT09RekZyQ1REY05fcw?oc=5",
+          "published": "Thu, 10 Sep 2026 07:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "zero trust",
+          "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
+          "company_rank": 2,
+          "company_total_score": 14.5
+        },
+        {
+          "company": "General Dynamics",
+          "liatrio_service_area": "Digital Transformation",
+          "headline": "General Dynamics Mission Systems Announces Ron Moore as New CIO - General Dynamics Mission Systems",
+          "source": "General Dynamics Mission Systems",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmg3WG5GNElzdEJKandBWUF1dzBrSmhJdGVTRVJ6SkZCd3pWb3laMGdTdm12WlY3MlY1cDFTLWktY2VpdVllMmZMVG93ajFHLVg4QnlOWVk4cmNBeGlzSncyaENueWJLTGJjcFQ0cERXdDVrV2lfeXN5clJ5OGJwN1AyaFJSTGhBZm1MYlQ1Rml1azRVdElFbWk3Y3lnUjFWQ3JzSUtoMkxlR0lya1VsS0JaclFVLVpPZ0NDb1NGMHg?oc=5",
+          "published": "Mon, 02 Feb 2026 08:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "new CIO",
+          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
+          "company_rank": 2,
+          "company_total_score": 14.5
+        },
+        {
+          "company": "General Dynamics",
+          "liatrio_service_area": "Digital Transformation",
+          "headline": "Empower AI acquires data, digital transformation outfit - Washington Technology",
+          "source": "Washington Technology",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON3ljYm91cDVjb0ZOWHJmeGVjTW9QeW53MmJMZWFhOXVDNndMRDdqY0NVNE0zV0hJUFp0dll2UTc2aDhJYUszVDF3T1VxckpqaVZRRm0zWUhwcUJaV3QtUDJmeF9JLXFSS0U4V3VDUFVjWHk0QUg4RkozcjZqbHJ4bUpZWGl1WllkSWNKd2g0a3B3YnAybXc1TnJWWVJxSDFLUllVOUNjai10VU85cEJ1bkxCZzNmdUlt?oc=5",
+          "published": "Tue, 07 Jul 2026 07:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "digital transformation",
+          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
+          "company_rank": 2,
+          "company_total_score": 14.5
+        },
+        {
+          "company": "General Dynamics",
+          "liatrio_service_area": "Strategic Signal",
+          "headline": "General Dynamics protests DISA’s Enclave contract expansion - Federal News Network",
+          "source": "Federal News Network",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTXNaNHdQRlBDOGRsZXRFZEFwUjJyTDByWXdZSHlvT3NQU1Y3QThEZVJUX2k2eUIwRXozNVRMX0tiQ3BadTZXZGpGS2pOZWgwSHJlTWFuWF9iWmRvWlJQU2pSc1AwSnpya3J5WVNncVdqRkRneFRzcWk2TXp6TFJLWnRqNG1mRVVkN2pKUnpXYWtqR2VqV04zcGxEbjk0Tm8wT2ZvNVZZSnVUbGNaUEo0?oc=5",
+          "published": "Fri, 17 Jul 2026 07:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "expansion",
+          "outreach_angle": "Company is investing in technology. Position Liatrio as their transformation partner.",
+          "company_rank": 2,
+          "company_total_score": 14.5
+        },
+        {
+          "company": "General Dynamics",
+          "liatrio_service_area": "Digital Transformation",
+          "headline": "GDIT Awarded $1.5B STRATCOM IT Modernization Contract - GovCon Wire",
+          "source": "GovCon Wire",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNzhKZ1ZEZXhmSW55NWlmc1VkZVRwODZxR1ZnbnZ3MzNEdHpZV3ZFRmRpZ09GMUpURWxWRm1US0t3Rm1FR2VIT1ZCUnNYeUJqTFZCOWFrS3NHR2NJMXZfb1FrVjVHcEx4bGx0bG5VTmhTdmRfU2ptRGpVZzQ5dC04cjB2RXlGZw?oc=5",
+          "published": "Fri, 26 Sep 2025 07:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "IT modernization",
+          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
+          "company_rank": 2,
+          "company_total_score": 14.5
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "company": "Lockheed Martin",
       "total_score": 13.5,
       "leads": [
@@ -244,7 +407,7 @@
           "relevance_score": 1.5,
           "matched_keywords": "expansion",
           "outreach_angle": "Company is investing in technology. Position Liatrio as their transformation partner.",
-          "company_rank": 2,
+          "company_rank": 3,
           "company_total_score": 13.5
         },
         {
@@ -257,20 +420,7 @@
           "relevance_score": 1,
           "matched_keywords": "digital transformation",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 2,
-          "company_total_score": 13.5
-        },
-        {
-          "company": "Lockheed Martin",
-          "liatrio_service_area": "DevOps & Platform Engineering",
-          "headline": "Ten Great DevOps Job Opportunities - DevOps.com",
-          "source": "DevOps.com",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50clN0d1JnbllsWEJ1d2lFZ3hzMWlaaW1QaEthamRpYUd0YkluQ01mTFU2eXhjZ0ZkUDFXcDFBX3B2b0YtZWVzN09ub0xhWmoyandPcUJYVEE1eTdkRHZBZEszb1ZTUQ?oc=5",
-          "published": "Tue, 26 May 2026 07:00:00 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "DevOps",
-          "outreach_angle": "Liatrio builds internal developer platforms that accelerate delivery. Offer a DevOps maturity assessment.",
-          "company_rank": 2,
+          "company_rank": 3,
           "company_total_score": 13.5
         },
         {
@@ -283,7 +433,20 @@
           "relevance_score": 1,
           "matched_keywords": "Kubernetes",
           "outreach_angle": "Liatrio builds internal developer platforms that accelerate delivery. Offer a DevOps maturity assessment.",
-          "company_rank": 2,
+          "company_rank": 3,
+          "company_total_score": 13.5
+        },
+        {
+          "company": "Lockheed Martin",
+          "liatrio_service_area": "DevOps & Platform Engineering",
+          "headline": "Ten Great DevOps Job Opportunities - DevOps.com",
+          "source": "DevOps.com",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50clN0d1JnbllsWEJ1d2lFZ3hzMWlaaW1QaEthamRpYUd0YkluQ01mTFU2eXhjZ0ZkUDFXcDFBX3B2b0YtZWVzN09ub0xhWmoyandPcUJYVEE1eTdkRHZBZEszb1ZTUQ?oc=5",
+          "published": "Tue, 26 May 2026 07:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "DevOps",
+          "outreach_angle": "Liatrio builds internal developer platforms that accelerate delivery. Offer a DevOps maturity assessment.",
+          "company_rank": 3,
           "company_total_score": 13.5
         },
         {
@@ -296,20 +459,7 @@
           "relevance_score": 1,
           "matched_keywords": "Kubernetes",
           "outreach_angle": "Liatrio builds internal developer platforms that accelerate delivery. Offer a DevOps maturity assessment.",
-          "company_rank": 2,
-          "company_total_score": 13.5
-        },
-        {
-          "company": "Lockheed Martin",
-          "liatrio_service_area": "Security & Compliance",
-          "headline": "Lockheed Martin's DevSecOps Transformation Journey - Amazon Web Services (AWS)",
-          "source": "Amazon Web Services (AWS)",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzdlo4ZGZaUXI4RXQyYmpPZ2M5VnA2Y0pUbWZvYXktY1FGNVc3VV9XQzNXZ3JUZlN4REVMYi04bXJiV2xUdzBmeW9UTFRhZl9wX0w2WWQ5QldDbHgyOFRn?oc=5",
-          "published": "Sun, 18 Jan 2026 18:01:35 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "DevSecOps",
-          "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
-          "company_rank": 2,
+          "company_rank": 3,
           "company_total_score": 13.5
         },
         {
@@ -322,7 +472,20 @@
           "relevance_score": 1,
           "matched_keywords": "CMMC",
           "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
-          "company_rank": 2,
+          "company_rank": 3,
+          "company_total_score": 13.5
+        },
+        {
+          "company": "Lockheed Martin",
+          "liatrio_service_area": "Security & Compliance",
+          "headline": "Lockheed Martin's DevSecOps Transformation Journey - Amazon Web Services (AWS)",
+          "source": "Amazon Web Services (AWS)",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzdlo4ZGZaUXI4RXQyYmpPZ2M5VnA2Y0pUbWZvYXktY1FGNVc3VV9XQzNXZ3JUZlN4REVMYi04bXJiV2xUdzBmeW9UTFRhZl9wX0w2WWQ5QldDbHgyOFRn?oc=5",
+          "published": "Sun, 18 Jan 2026 18:01:35 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "DevSecOps",
+          "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
+          "company_rank": 3,
           "company_total_score": 13.5
         },
         {
@@ -335,7 +498,7 @@
           "relevance_score": 1,
           "matched_keywords": "digital transformation",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 2,
+          "company_rank": 3,
           "company_total_score": 13.5
         },
         {
@@ -348,7 +511,7 @@
           "relevance_score": 1,
           "matched_keywords": "digital transformation",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 2,
+          "company_rank": 3,
           "company_total_score": 13.5
         },
         {
@@ -361,7 +524,7 @@
           "relevance_score": 1,
           "matched_keywords": "new CIO",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 2,
+          "company_rank": 3,
           "company_total_score": 13.5
         },
         {
@@ -374,7 +537,7 @@
           "relevance_score": 1,
           "matched_keywords": "IT modernization",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 2,
+          "company_rank": 3,
           "company_total_score": 13.5
         },
         {
@@ -387,7 +550,7 @@
           "relevance_score": 1,
           "matched_keywords": "IT modernization",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 2,
+          "company_rank": 3,
           "company_total_score": 13.5
         },
         {
@@ -400,163 +563,163 @@
           "relevance_score": 1,
           "matched_keywords": "IT modernization",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 2,
+          "company_rank": 3,
           "company_total_score": 13.5
         }
       ]
     },
     {
-      "rank": 3,
-      "company": "General Dynamics",
-      "total_score": 13.0,
+      "rank": 4,
+      "company": "Leidos",
+      "total_score": 12.0,
       "leads": [
         {
-          "company": "General Dynamics",
-          "liatrio_service_area": "Enterprise AI",
-          "headline": "General Dynamics taps Primordial to build AI assistant for combat vehicle crews - Breaking Defense",
-          "source": "Breaking Defense",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONllkc0lCR0M3eC1rcXRNajhNMEpMNk1fdk5WZ2dDRElaSzFrb3hVV1dTUVJKd1NfdHdvYl9kZWRKMG1UdDBHZGJOclVRblgtR1l3aUNCaEl6ZUtESlMyeWhGbzhJV2VPWXdwQlVLYndXWV9MeEZraVpYNEJ6WG0yMm9USVhlTXppdlFOS054VmQ1OHU5U3NUZjBrYWptYWpVVzBDby13aWNPSEY1bmVYdzVrQVZvMTA?oc=5",
-          "published": "Wed, 07 Oct 2026 07:00:00 GMT",
+          "company": "Leidos",
+          "liatrio_service_area": "Workforce Enablement",
+          "headline": "BigBear.ai vs. Palantir: Which Defense AI Stock Is the Safer Bet? - TradingView",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaEN6azM0bW5FQTMxUFJMTUZ3eTJJZGFIc0hJcDBWdVJOMmlyV1lwaHRoVUczeHBfREFXSmItQlBrX25CLVAwQS1YVUxDXzhtb1hSa3hldDdDUEF2ZkJEZnpLZVprTU1tU3hLOFY3ZkRjeVlsbElPZWxMRV8zRjAtejJJYnAxTHVBNWVJclhRYjhnekVwMkFjZUg2TnBHbVpONXlLNnhlZTlqN2lWQWVEMjJNMWtFZEJkWkE?oc=5",
+          "published": "Mon, 30 Nov 2026 08:00:00 GMT",
           "relevance_score": 1.5,
-          "matched_keywords": "AI assistant",
-          "outreach_angle": "Liatrio helps enterprises move from AI pilots to production-scale AI. Offer an AI Strategy Session.",
-          "company_rank": 3,
-          "company_total_score": 13.0
+          "matched_keywords": "SAFe",
+          "outreach_angle": "Liatrio coaches engineering teams to become high-performing. Offer a team enablement workshop.",
+          "company_rank": 4,
+          "company_total_score": 12.0
         },
         {
-          "company": "General Dynamics",
-          "liatrio_service_area": "Security & Compliance",
-          "headline": "GDIT taps AppGate zero trust technology to strengthen federal cyber resilience and secure interagency access - Industrial Cyber",
-          "source": "Industrial Cyber",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS2w2WkNnNDkzWjBhX09XWmwxdnk2Q0Q0VDM2cllKOUV6TDhPejNlTExLNXBZTDU2cFZFV2pEOEp5aS1La0c5RzhBRExwaWRSeGNUNklmd1ZpbHhHZ0NmUXpMaHdRcmc2cnlrVzFMMTJ2TjFvXzMxZ3VMVXFNUnNYSFJRLVY2ZFNLRTFyWC1FbFJPVmZLWXB2Z2dGU2lfX2V2em1Bck0zaTdJUng3eHZ3WGJaTVBmUHRqTVpIRHlzdmRNMkJrWW5Qd3dVempmNEN4eTZISDB0YWg?oc=5",
-          "published": "Tue, 03 Nov 2026 08:00:00 GMT",
-          "relevance_score": 1.5,
-          "matched_keywords": "zero trust",
-          "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
-          "company_rank": 3,
-          "company_total_score": 13.0
-        },
-        {
-          "company": "General Dynamics",
-          "liatrio_service_area": "Security & Compliance",
-          "headline": "GDIT Launches Everest Zero Trust Portfolio for Government IT and Defense Systems - Homeland Security Today",
-          "source": "Homeland Security Today",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV0pfUVhrajBsRERTeEg4X0d2c1VKM1lyZDdsWWtfMlBXRk1BSkVZTThiejBRcjFaWURlTzFtLS1RVHhIdHFPZVhCMEdHZF9HMnI5Tm53ZjUxdTBEZUlzRU5mR2psZVYyR1lSbmxESGtaSlhNN3Z2SlNJZWpGdzZORHAtMVlXUTVYSmV6S1dQUTkyOFVENEJIRlgwWEpuMHJaYUVwRG1Xd1BuYVpUQktVMlJoUVQ4RVdMaVdwT3pDbHdHdEhTeGc?oc=5",
-          "published": "Wed, 09 Sep 2026 07:00:00 GMT",
-          "relevance_score": 1.5,
-          "matched_keywords": "zero trust",
-          "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
-          "company_rank": 3,
-          "company_total_score": 13.0
-        },
-        {
-          "company": "General Dynamics",
-          "liatrio_service_area": "Digital Transformation",
-          "headline": "General Dynamics wins $922 million contract for CENTCOM IT modernization - Breaking Defense",
-          "source": "Breaking Defense",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQTRRbGpyN1JrZnE2cXNRanQyYUV6V3FZSHJrb1ViS053akg5cThSbmFwbkFXS0pzVFJ4RGF4ZkJiR1Vqemt2Tjdtbmd4TW9LOXVCREpkSGppbHVFNWlDZTgwbUxpNko2dEIxQlF4WmdsQXRRQmJsRkszMDV4b2pPUlV6UVI0RGFZM1RFa1JkRW9EZTZUMUtQcGNrQUZFVmpkNm1BRGFnS3BfMFl3?oc=5",
-          "published": "Fri, 29 Mar 2024 07:00:00 GMT",
-          "relevance_score": 1.5,
-          "matched_keywords": "IT modernization",
-          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 3,
-          "company_total_score": 13.0
-        },
-        {
-          "company": "General Dynamics",
+          "company": "Leidos",
           "liatrio_service_area": "Cloud Migration",
-          "headline": "Accenture touts $127M Army cloud migration award - Washington Technology",
-          "source": "Washington Technology",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWUsyRDF3R3g2VFlDekFzWEUxZ3NUeU0wSU16Tm1VWlBpQnJWQjZKSzVES0NGNkowZFVkanJIOXpDNzBYQVJ5N1U3RHdGZEQzTXVpUklJSTRFeXJkcjVnd2NQdGdSbXhyZWxTNUw3aGJkQTVMYks2ZDktUWRwQlItWlg5aVJoNS1zY1VtTXdXZHpUNmxrdE4xY29CaUFmbmtaZlBwU3l5enItSDJ3eDFJ?oc=5",
-          "published": "Tue, 07 May 2024 07:00:00 GMT",
-          "relevance_score": 1,
+          "headline": "DOD gearing up for EHR cloud migration with Leidos expected to score big contract extension - DefenseScoop",
+          "source": "DefenseScoop",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXlhXzJ4N2pwaVVzT2hOLVhUb3FKM3pFZEpjNGhXaWd1NnJxM1B5M2FuMkk0bjdWdVlILWZKSTlKVVhZa2NGV3B6cDFuMkp6TTZkZWhpckdUbkZTQk03cTU3RVJtaWd3RFJESW5yS1F5YjVibFhtN2hEN3IxdmNMSUpLRnVEZDdsZk8wUHlwa0cteDF1YjJlWENBOXUzU0Rs?oc=5",
+          "published": "Wed, 23 Oct 2024 07:00:00 GMT",
+          "relevance_score": 1.5,
           "matched_keywords": "cloud migration",
           "outreach_angle": "Liatrio designs AI-ready cloud platforms. Offer a cloud migration assessment.",
-          "company_rank": 3,
-          "company_total_score": 13.0
+          "company_rank": 4,
+          "company_total_score": 12.0
         },
         {
-          "company": "General Dynamics",
-          "liatrio_service_area": "Security & Compliance",
-          "headline": "GDIT Launches Zero Trust Solutions for Government IT Systems - Security Info Watch",
-          "source": "Security Info Watch",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZ295WkhQMjRKczZ6MFpaMHhIcG1kaDluZ3dTemI1TkhBNTB5QVAteDhvS2V3TzNsXzVCYy1EMGdSazZoYnRZV01qUW0xeS1nYWl3ZF9RSG9ud3hyUnZoa0dNb2FCbDFlV1JQNGpEZEJlSGN1YUpGLWtwX2RpcXV6RmViOXdkN005aUhaWmVBWk00OWVmVHZ2RW9hWk5jTEhtUXFIU05xM2pNQ3d6Qko1dVBMdXNWVi1WNWxSUDBzWl8xSm5jQXduTUdnaTZwaFlWeGlfVkNn?oc=5",
-          "published": "Mon, 14 Sep 2026 07:00:00 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "zero trust",
-          "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
-          "company_rank": 3,
-          "company_total_score": 13.0
-        },
-        {
-          "company": "General Dynamics",
-          "liatrio_service_area": "Security & Compliance",
-          "headline": "GDIT Debuts Everest Zero Trust Offerings for Government IT - ExecutiveBiz",
+          "company": "Leidos",
+          "liatrio_service_area": "Enterprise AI",
+          "headline": "Leidos Teams Up With Trustible to Automate AI Governance - ExecutiveBiz",
           "source": "ExecutiveBiz",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VWHBGLTVtZGxFbFdqSnItbW1VZ3dZRFNDYXZWREJLREFKbTRCeFhxU2FpdUpINTQ5QzQ1NmU2Wl9lLVZxUWprTTl2NEhrQVBTbTNDMlJqcE9oTTlGOEYzb3JQelpwaXIwX1dBVHRaT09RekZyQ1REY05fcw?oc=5",
-          "published": "Thu, 10 Sep 2026 07:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcjA2UE8xM3JuYjRYS3JHcmFmMWlmczNsbVpDZFJWSFRiYzJrZDN2Q3RoQU1reEtiYjBDU2NFYmgtVzFvd2IxV2lHemJDU3c4WEtsTnVJQTR1YzQ4c2laT2dVdENmc2Mzcm5BWDYydjFaSk9uVVRnOF9RSFcyY3hGQlpxNVc?oc=5",
+          "published": "Thu, 05 Feb 2026 08:00:00 GMT",
           "relevance_score": 1,
-          "matched_keywords": "zero trust",
-          "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
-          "company_rank": 3,
-          "company_total_score": 13.0
+          "matched_keywords": "AI governance",
+          "outreach_angle": "Liatrio helps enterprises move from AI pilots to production-scale AI. Offer an AI Strategy Session.",
+          "company_rank": 4,
+          "company_total_score": 12.0
         },
         {
-          "company": "General Dynamics",
-          "liatrio_service_area": "Digital Transformation",
-          "headline": "General Dynamics Mission Systems Announces Ron Moore as New CIO - General Dynamics Mission Systems",
-          "source": "General Dynamics Mission Systems",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmg3WG5GNElzdEJKandBWUF1dzBrSmhJdGVTRVJ6SkZCd3pWb3laMGdTdm12WlY3MlY1cDFTLWktY2VpdVllMmZMVG93ajFHLVg4QnlOWVk4cmNBeGlzSncyaENueWJLTGJjcFQ0cERXdDVrV2lfeXN5clJ5OGJwN1AyaFJSTGhBZm1MYlQ1Rml1azRVdElFbWk3Y3lnUjFWQ3JzSUtoMkxlR0lya1VsS0JaclFVLVpPZ0NDb1NGMHg?oc=5",
-          "published": "Mon, 02 Feb 2026 08:00:00 GMT",
+          "company": "Leidos",
+          "liatrio_service_area": "Enterprise AI",
+          "headline": "Geoffrey Schaefer Named AI Strategy & Governance VP at Leidos - ExecutiveBiz",
+          "source": "ExecutiveBiz",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ19zMEtDTnpnaTZnSDJuRVpSYkFLaHRDdUV0Qk8xREg4N2NmX0lVdG01Z1FRMFVnOWVUQk1jMUdNa3pMMk1oOTBTS0ZnX0UzY3VwV0NQUzVDZkloMkdENUl4QWtwTUo5RUVWVFhNT1Jld0g2RUwtV3NmYk1hd0dyMzFTdnVVc2kwb1pkQTJXTkxaVjVfamwtUjN4SQ?oc=5",
+          "published": "Wed, 20 Nov 2024 08:00:00 GMT",
           "relevance_score": 1,
-          "matched_keywords": "new CIO",
-          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 3,
-          "company_total_score": 13.0
+          "matched_keywords": "AI strategy",
+          "outreach_angle": "Liatrio helps enterprises move from AI pilots to production-scale AI. Offer an AI Strategy Session.",
+          "company_rank": 4,
+          "company_total_score": 12.0
         },
         {
-          "company": "General Dynamics",
-          "liatrio_service_area": "Digital Transformation",
-          "headline": "Empower AI acquires data, digital transformation outfit - Washington Technology",
-          "source": "Washington Technology",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON3ljYm91cDVjb0ZOWHJmeGVjTW9QeW53MmJMZWFhOXVDNndMRDdqY0NVNE0zV0hJUFp0dll2UTc2aDhJYUszVDF3T1VxckpqaVZRRm0zWUhwcUJaV3QtUDJmeF9JLXFSS0U4V3VDUFVjWHk0QUg4RkozcjZqbHJ4bUpZWGl1WllkSWNKd2g0a3B3YnAybXc1TnJWWVJxSDFLUllVOUNjai10VU85cEJ1bkxCZzNmdUlt?oc=5",
-          "published": "Tue, 07 Jul 2026 07:00:00 GMT",
+          "company": "Leidos",
+          "liatrio_service_area": "Application Modernization",
+          "headline": "Paul Wilkinson Appointed Leidos SVP, Digital Modernization Practice Area Leader - GovCon Wire",
+          "source": "GovCon Wire",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT1lnejQ2ZDRReFUwUHZ3N2tzRlc0Z2xmZE5laWNzXy1va0VUNWx4c25uUm91SWVfbEdVX04tMmVxeXBGUkdhS2tETHQtQnRRLUJLYk5ORkFpVFM3YU5vbU8wckgzczhVc296eVhQRW1JWHZVemQwZWY5YVVFbzRBdjBtN1BzbEFvUWgzRzktbWQ5U3hRNjc3cGQ4TUVfTHF1QXVz?oc=5",
+          "published": "Wed, 23 Oct 2024 07:00:00 GMT",
           "relevance_score": 1,
-          "matched_keywords": "digital transformation",
-          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 3,
-          "company_total_score": 13.0
+          "matched_keywords": "digital modernization",
+          "outreach_angle": "Liatrio turns legacy apps into cloud-native, AI-ready software. Offer a modernization roadmap.",
+          "company_rank": 4,
+          "company_total_score": 12.0
         },
         {
-          "company": "General Dynamics",
+          "company": "Leidos",
           "liatrio_service_area": "Strategic Signal",
-          "headline": "General Dynamics protests DISA’s Enclave contract expansion - Federal News Network",
+          "headline": "DISA faces another protest over Enclave contract expansion - Federal News Network",
           "source": "Federal News Network",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTXNaNHdQRlBDOGRsZXRFZEFwUjJyTDByWXdZSHlvT3NQU1Y3QThEZVJUX2k2eUIwRXozNVRMX0tiQ3BadTZXZGpGS2pOZWgwSHJlTWFuWF9iWmRvWlJQU2pSc1AwSnpya3J5WVNncVdqRkRneFRzcWk2TXp6TFJLWnRqNG1mRVVkN2pKUnpXYWtqR2VqV04zcGxEbjk0Tm8wT2ZvNVZZSnVUbGNaUEo0?oc=5",
-          "published": "Fri, 17 Jul 2026 07:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSkM3eUJ6QlJvMEFJRlNtU3NmMlJ5RG8wZlBZb3FxelFYcFVra1dfbndSSTZTYVBsLVN5UVhhWEdBdDhxYkVXWTZxWHBEa0ExNDVMNUZwQV9hUHNETXc2aVkycm9kZERwcjhMWG9IbkUwODhBd0xWVHhtYWM2MEdOTGFuYzVjbS11Z1diVGhVMEdZMm94ZDBpVTRyS1QzYkp6TXdqdXpoZVY5U3E4SFRN?oc=5",
+          "published": "Fri, 16 Oct 2026 07:00:00 GMT",
           "relevance_score": 1,
           "matched_keywords": "expansion",
           "outreach_angle": "Company is investing in technology. Position Liatrio as their transformation partner.",
-          "company_rank": 3,
-          "company_total_score": 13.0
+          "company_rank": 4,
+          "company_total_score": 12.0
         },
         {
-          "company": "General Dynamics",
+          "company": "Leidos",
+          "liatrio_service_area": "Security & Compliance",
+          "headline": "Dropzone AI Takes Agentic SOC To Federal Agencies With FedRAMP High Certification - - Enterprise Times",
+          "source": "Enterprise Times",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHdjb1JJSFFJZWFDeU4wVzFYWGFQUU5TOFRDeWJzRnI5ZDBJd3ZtcVZzMUVGVlluQ05vZDkxSmFtOGU2S0htUmpSTlpVODRYQS1ob2NfU2pBTEQ2MkpTaXJTN092a0lNRnJLQkR6VVdNNS1aM2o5bDM4TklrSTJWb2lTdHRwR19fbjBpeklJMkFYX1ZJd2V0dDEwNV9KSEp2YjU2c0ZFQ3BJRVV1dVFIWXhENTlFMDQxcXFPRVNnYzBzNGV5MUE?oc=5",
+          "published": "Fri, 06 Nov 2026 08:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "FedRAMP",
+          "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
+          "company_rank": 4,
+          "company_total_score": 12.0
+        },
+        {
+          "company": "Leidos",
+          "liatrio_service_area": "Security & Compliance",
+          "headline": "Dropzone AI Achieves FedRAMP High (Class D) Certification Through Second Front, Opening Federal Agencies to Agentic Security Operations - Business Wire",
+          "source": "Business Wire",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdlh6cHZNZDlLYWtjMmNHckF2aFdLbWc1ZTJpbXl6c2tXRmFIVXJhcDRNb0IyRldGUkM4UkNiRTJUa2pFbzYwb0U0aDltZ3AtWTV3WGxZVU00eWhwQUhsQWhIYldnM2F0eFFfWnJfUUNkODNtVko0S3ptR3lPelR0T3haUm9Nd0d3OGc0V3hCWFZ6YXNVb3R5N2dOb3hxWm5ZQXFPMTFXSy1nanVjZklEMlRvUHNUdWw4QUpaRGNyUGVuSVVCYXRrbHlFY0xfUF9iajlTXzFjeXFrbUZyclI2eF9xeDIxcDN6ckxEYjN5a2xqYWxaRm12LWtoWVROMHdtMjBWWllsb1VpY3hYZkZlYUl6YUZNTHpp?oc=5",
+          "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "FedRAMP",
+          "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
+          "company_rank": 4,
+          "company_total_score": 12.0
+        },
+        {
+          "company": "Leidos",
+          "liatrio_service_area": "Enterprise AI",
+          "headline": "Leidos Expands ServiceNow AI Platform to Transform Employee Services and IT Operations - WashingtonExec",
+          "source": "WashingtonExec",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN2UxYklJRjY3VXBjNkZEMHg4Q3Zqd0lTXzROSFFKcmc4MTJpTjZtYXB4RFVadW5mb3FTaTRsaWxYdlpPWkh5c19lQVlQdks3b2JpclQ2WUEzaDFCY01McFZzczZpdzZSeXZjZGxwblBjS3N5ZUVkUnhuUEJHaWZFaG9wbVZzRml6ZXpSeGFLY2hxVGl3UE82UDVfSS1ZdGViYzJjNUFSTWVKQ1VmSFZIOEpNWV9qNmpEZEE?oc=5",
+          "published": "Wed, 22 Jul 2026 07:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "AI platform",
+          "outreach_angle": "Liatrio helps enterprises move from AI pilots to production-scale AI. Offer an AI Strategy Session.",
+          "company_rank": 4,
+          "company_total_score": 12.0
+        },
+        {
+          "company": "Leidos",
           "liatrio_service_area": "Digital Transformation",
-          "headline": "GDIT Awarded $1.5B STRATCOM IT Modernization Contract - GovCon Wire",
-          "source": "GovCon Wire",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNzhKZ1ZEZXhmSW55NWlmc1VkZVRwODZxR1ZnbnZ3MzNEdHpZV3ZFRmRpZ09GMUpURWxWRm1US0t3Rm1FR2VIT1ZCUnNYeUJqTFZCOWFrS3NHR2NJMXZfb1FrVjVHcEx4bGx0bG5VTmhTdmRfU2ptRGpVZzQ5dC04cjB2RXlGZw?oc=5",
-          "published": "Fri, 26 Sep 2025 07:00:00 GMT",
+          "headline": "18F shutters, leaving agencies without a key partner in digital transformation; GSA tells agencies to terminate contracts with top-10 consulting firms - FedScoop",
+          "source": "FedScoop",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaVBsbi1pUDI0VUNNNDZSS2o1OURfMnNkYlJXTzlDSDhrUkRtS1oxV19KSnFTdS1kVV9wb2FYaDVUeE95MUFNcnVEYlVQMnN2Wk5fM0xiZjlNOTlYLWg5SFpSeVRPTjFTODBxWGZ3ekJmUG5PcWJRRExvVEJVSWlkWDVsLUl2UTdXR28xUzFaaw?oc=5",
+          "published": "Mon, 03 Mar 2025 08:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "digital transformation",
+          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
+          "company_rank": 4,
+          "company_total_score": 12.0
+        },
+        {
+          "company": "Leidos",
+          "liatrio_service_area": "Digital Transformation",
+          "headline": "Leidos Secures 4 DOS Global IT Modernization Awards - ExecutiveBiz",
+          "source": "ExecutiveBiz",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aYU8wYVBzRUwyRkxhVFhicVBpbU9tTVh0WFVzZEgyZXNsLU1VRTBTbTZVMk1XLVpjRDlzVTlET2hLMmVxNjBBdk5GMW1GQXJYYjA3ZGlXMEUtUnF0TlJnSV84eDRZU3oxbC1JZWpEMHU4NXBtd09IZVk0b2o?oc=5",
+          "published": "Fri, 22 May 2026 07:00:00 GMT",
           "relevance_score": 1,
           "matched_keywords": "IT modernization",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 3,
-          "company_total_score": 13.0
+          "company_rank": 4,
+          "company_total_score": 12.0
         }
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "company": "General Electric",
       "total_score": 11.0,
       "leads": [
@@ -570,7 +733,7 @@
           "relevance_score": 1.5,
           "matched_keywords": "digital transformation",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 4,
+          "company_rank": 5,
           "company_total_score": 11.0
         },
         {
@@ -583,7 +746,7 @@
           "relevance_score": 1.5,
           "matched_keywords": "digital transformation",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 4,
+          "company_rank": 5,
           "company_total_score": 11.0
         },
         {
@@ -596,7 +759,7 @@
           "relevance_score": 1,
           "matched_keywords": "DevOps",
           "outreach_angle": "Liatrio builds internal developer platforms that accelerate delivery. Offer a DevOps maturity assessment.",
-          "company_rank": 4,
+          "company_rank": 5,
           "company_total_score": 11.0
         },
         {
@@ -609,7 +772,7 @@
           "relevance_score": 1,
           "matched_keywords": "DevOps",
           "outreach_angle": "Liatrio builds internal developer platforms that accelerate delivery. Offer a DevOps maturity assessment.",
-          "company_rank": 4,
+          "company_rank": 5,
           "company_total_score": 11.0
         },
         {
@@ -622,7 +785,7 @@
           "relevance_score": 1,
           "matched_keywords": "Kubernetes",
           "outreach_angle": "Liatrio builds internal developer platforms that accelerate delivery. Offer a DevOps maturity assessment.",
-          "company_rank": 4,
+          "company_rank": 5,
           "company_total_score": 11.0
         },
         {
@@ -635,7 +798,7 @@
           "relevance_score": 1,
           "matched_keywords": "cloud-native",
           "outreach_angle": "Liatrio turns legacy apps into cloud-native, AI-ready software. Offer a modernization roadmap.",
-          "company_rank": 4,
+          "company_rank": 5,
           "company_total_score": 11.0
         },
         {
@@ -648,7 +811,7 @@
           "relevance_score": 1,
           "matched_keywords": "digital transformation",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 4,
+          "company_rank": 5,
           "company_total_score": 11.0
         },
         {
@@ -661,7 +824,7 @@
           "relevance_score": 1,
           "matched_keywords": "zero trust",
           "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
-          "company_rank": 4,
+          "company_rank": 5,
           "company_total_score": 11.0
         },
         {
@@ -674,7 +837,7 @@
           "relevance_score": 1,
           "matched_keywords": "digital transformation",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 4,
+          "company_rank": 5,
           "company_total_score": 11.0
         },
         {
@@ -687,140 +850,29 @@
           "relevance_score": 1,
           "matched_keywords": "developer productivity",
           "outreach_angle": "Liatrio coaches engineering teams to become high-performing. Offer a team enablement workshop.",
-          "company_rank": 4,
+          "company_rank": 5,
           "company_total_score": 11.0
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "company": "Leidos",
-      "total_score": 9.5,
-      "leads": [
-        {
-          "company": "Leidos",
-          "liatrio_service_area": "Cloud Migration",
-          "headline": "DOD gearing up for EHR cloud migration with Leidos expected to score big contract extension - DefenseScoop",
-          "source": "DefenseScoop",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXlhXzJ4N2pwaVVzT2hOLVhUb3FKM3pFZEpjNGhXaWd1NnJxM1B5M2FuMkk0bjdWdVlILWZKSTlKVVhZa2NGV3B6cDFuMkp6TTZkZWhpckdUbkZTQk03cTU3RVJtaWd3RFJESW5yS1F5YjVibFhtN2hEN3IxdmNMSUpLRnVEZDdsZk8wUHlwa0cteDF1YjJlWENBOXUzU0Rs?oc=5",
-          "published": "Wed, 23 Oct 2024 07:00:00 GMT",
-          "relevance_score": 1.5,
-          "matched_keywords": "cloud migration",
-          "outreach_angle": "Liatrio designs AI-ready cloud platforms. Offer a cloud migration assessment.",
-          "company_rank": 5,
-          "company_total_score": 9.5
-        },
-        {
-          "company": "Leidos",
-          "liatrio_service_area": "Enterprise AI",
-          "headline": "Leidos Teams Up With Trustible to Automate AI Governance - ExecutiveBiz",
-          "source": "ExecutiveBiz",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcjA2UE8xM3JuYjRYS3JHcmFmMWlmczNsbVpDZFJWSFRiYzJrZDN2Q3RoQU1reEtiYjBDU2NFYmgtVzFvd2IxV2lHemJDU3c4WEtsTnVJQTR1YzQ4c2laT2dVdENmc2Mzcm5BWDYydjFaSk9uVVRnOF9RSFcyY3hGQlpxNVc?oc=5",
-          "published": "Thu, 05 Feb 2026 08:00:00 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "AI governance",
-          "outreach_angle": "Liatrio helps enterprises move from AI pilots to production-scale AI. Offer an AI Strategy Session.",
-          "company_rank": 5,
-          "company_total_score": 9.5
-        },
-        {
-          "company": "Leidos",
-          "liatrio_service_area": "Enterprise AI",
-          "headline": "Geoffrey Schaefer Named AI Strategy & Governance VP at Leidos - ExecutiveBiz",
-          "source": "ExecutiveBiz",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ19zMEtDTnpnaTZnSDJuRVpSYkFLaHRDdUV0Qk8xREg4N2NmX0lVdG01Z1FRMFVnOWVUQk1jMUdNa3pMMk1oOTBTS0ZnX0UzY3VwV0NQUzVDZkloMkdENUl4QWtwTUo5RUVWVFhNT1Jld0g2RUwtV3NmYk1hd0dyMzFTdnVVc2kwb1pkQTJXTkxaVjVfamwtUjN4SQ?oc=5",
-          "published": "Wed, 20 Nov 2024 08:00:00 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "AI strategy",
-          "outreach_angle": "Liatrio helps enterprises move from AI pilots to production-scale AI. Offer an AI Strategy Session.",
-          "company_rank": 5,
-          "company_total_score": 9.5
-        },
-        {
-          "company": "Leidos",
-          "liatrio_service_area": "Application Modernization",
-          "headline": "Paul Wilkinson Appointed Leidos SVP, Digital Modernization Practice Area Leader - GovCon Wire",
-          "source": "GovCon Wire",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT1lnejQ2ZDRReFUwUHZ3N2tzRlc0Z2xmZE5laWNzXy1va0VUNWx4c25uUm91SWVfbEdVX04tMmVxeXBGUkdhS2tETHQtQnRRLUJLYk5ORkFpVFM3YU5vbU8wckgzczhVc296eVhQRW1JWHZVemQwZWY5YVVFbzRBdjBtN1BzbEFvUWgzRzktbWQ5U3hRNjc3cGQ4TUVfTHF1QXVz?oc=5",
-          "published": "Wed, 23 Oct 2024 07:00:00 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "digital modernization",
-          "outreach_angle": "Liatrio turns legacy apps into cloud-native, AI-ready software. Offer a modernization roadmap.",
-          "company_rank": 5,
-          "company_total_score": 9.5
-        },
-        {
-          "company": "Leidos",
-          "liatrio_service_area": "Strategic Signal",
-          "headline": "DISA faces another protest over Enclave contract expansion - Federal News Network",
-          "source": "Federal News Network",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSkM3eUJ6QlJvMEFJRlNtU3NmMlJ5RG8wZlBZb3FxelFYcFVra1dfbndSSTZTYVBsLVN5UVhhWEdBdDhxYkVXWTZxWHBEa0ExNDVMNUZwQV9hUHNETXc2aVkycm9kZERwcjhMWG9IbkUwODhBd0xWVHhtYWM2MEdOTGFuYzVjbS11Z1diVGhVMEdZMm94ZDBpVTRyS1QzYkp6TXdqdXpoZVY5U3E4SFRN?oc=5",
-          "published": "Fri, 16 Oct 2026 07:00:00 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "expansion",
-          "outreach_angle": "Company is investing in technology. Position Liatrio as their transformation partner.",
-          "company_rank": 5,
-          "company_total_score": 9.5
-        },
-        {
-          "company": "Leidos",
-          "liatrio_service_area": "Security & Compliance",
-          "headline": "Dropzone AI Takes Agentic SOC To Federal Agencies With FedRAMP High Certification - - Enterprise Times",
-          "source": "Enterprise Times",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHdjb1JJSFFJZWFDeU4wVzFYWGFQUU5TOFRDeWJzRnI5ZDBJd3ZtcVZzMUVGVlluQ05vZDkxSmFtOGU2S0htUmpSTlpVODRYQS1ob2NfU2pBTEQ2MkpTaXJTN092a0lNRnJLQkR6VVdNNS1aM2o5bDM4TklrSTJWb2lTdHRwR19fbjBpeklJMkFYX1ZJd2V0dDEwNV9KSEp2YjU2c0ZFQ3BJRVV1dVFIWXhENTlFMDQxcXFPRVNnYzBzNGV5MUE?oc=5",
-          "published": "Fri, 06 Nov 2026 08:00:00 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "FedRAMP",
-          "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
-          "company_rank": 5,
-          "company_total_score": 9.5
-        },
-        {
-          "company": "Leidos",
-          "liatrio_service_area": "Enterprise AI",
-          "headline": "Leidos Expands ServiceNow AI Platform to Transform Employee Services and IT Operations - WashingtonExec",
-          "source": "WashingtonExec",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN2UxYklJRjY3VXBjNkZEMHg4Q3Zqd0lTXzROSFFKcmc4MTJpTjZtYXB4RFVadW5mb3FTaTRsaWxYdlpPWkh5c19lQVlQdks3b2JpclQ2WUEzaDFCY01McFZzczZpdzZSeXZjZGxwblBjS3N5ZUVkUnhuUEJHaWZFaG9wbVZzRml6ZXpSeGFLY2hxVGl3UE82UDVfSS1ZdGViYzJjNUFSTWVKQ1VmSFZIOEpNWV9qNmpEZEE?oc=5",
-          "published": "Wed, 22 Jul 2026 07:00:00 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "AI platform",
-          "outreach_angle": "Liatrio helps enterprises move from AI pilots to production-scale AI. Offer an AI Strategy Session.",
-          "company_rank": 5,
-          "company_total_score": 9.5
-        },
-        {
-          "company": "Leidos",
-          "liatrio_service_area": "Digital Transformation",
-          "headline": "18F shutters, leaving agencies without a key partner in digital transformation; GSA tells agencies to terminate contracts with top-10 consulting firms - FedScoop",
-          "source": "FedScoop",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaVBsbi1pUDI0VUNNNDZSS2o1OURfMnNkYlJXTzlDSDhrUkRtS1oxV19KSnFTdS1kVV9wb2FYaDVUeE95MUFNcnVEYlVQMnN2Wk5fM0xiZjlNOTlYLWg5SFpSeVRPTjFTODBxWGZ3ekJmUG5PcWJRRExvVEJVSWlkWDVsLUl2UTdXR28xUzFaaw?oc=5",
-          "published": "Mon, 03 Mar 2025 08:00:00 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "digital transformation",
-          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 5,
-          "company_total_score": 9.5
-        },
-        {
-          "company": "Leidos",
-          "liatrio_service_area": "Digital Transformation",
-          "headline": "Leidos Secures 4 DOS Global IT Modernization Awards - ExecutiveBiz",
-          "source": "ExecutiveBiz",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aYU8wYVBzRUwyRkxhVFhicVBpbU9tTVh0WFVzZEgyZXNsLU1VRTBTbTZVMk1XLVpjRDlzVTlET2hLMmVxNjBBdk5GMW1GQXJYYjA3ZGlXMEUtUnF0TlJnSV84eDRZU3oxbC1JZWpEMHU4NXBtd09IZVk0b2o?oc=5",
-          "published": "Fri, 22 May 2026 07:00:00 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "IT modernization",
-          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 5,
-          "company_total_score": 9.5
         }
       ]
     },
     {
       "rank": 6,
       "company": "Johnson Controls",
-      "total_score": 9,
+      "total_score": 11,
       "leads": [
+        {
+          "company": "Johnson Controls",
+          "liatrio_service_area": "Enterprise AI",
+          "headline": "AI Adoption In Government Facilities 2026 - Johnson Controls",
+          "source": "Johnson Controls",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOam54Z2EzdXlVN1Y5R09ZVEtkcW1YX1FxV3h0eWtCSlE0RFZPVktOLTczX3I3MHktdHJfWUlTZ0g3aVJkeHU0aUxUcVRlckVmZU9tUEw0b1RraUtSRW9PcEZlQWFfWE5GWXJnYUM0T0tHNm9WeThpUTM2QUVqRUZNRm5BSVhtSG1jSl80dkV4MGowaDh1eTFVbzhVTE9FOW5NUjI0RFhoNUd3ZFlteExUaFZJVQ?oc=5",
+          "published": "Mon, 21 Sep 2026 07:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "AI adoption",
+          "outreach_angle": "Liatrio helps enterprises move from AI pilots to production-scale AI. Offer an AI Strategy Session.",
+          "company_rank": 6,
+          "company_total_score": 11
+        },
         {
           "company": "Johnson Controls",
           "liatrio_service_area": "Strategic Signal",
@@ -832,7 +884,7 @@
           "matched_keywords": "expansion",
           "outreach_angle": "Company is investing in technology. Position Liatrio as their transformation partner.",
           "company_rank": 6,
-          "company_total_score": 9
+          "company_total_score": 11
         },
         {
           "company": "Johnson Controls",
@@ -845,7 +897,7 @@
           "matched_keywords": "AI strategy",
           "outreach_angle": "Liatrio helps enterprises move from AI pilots to production-scale AI. Offer an AI Strategy Session.",
           "company_rank": 6,
-          "company_total_score": 9
+          "company_total_score": 11
         },
         {
           "company": "Johnson Controls",
@@ -858,7 +910,7 @@
           "matched_keywords": "digital transformation",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
           "company_rank": 6,
-          "company_total_score": 9
+          "company_total_score": 11
         },
         {
           "company": "Johnson Controls",
@@ -871,7 +923,7 @@
           "matched_keywords": "cloud-native",
           "outreach_angle": "Liatrio turns legacy apps into cloud-native, AI-ready software. Offer a modernization roadmap.",
           "company_rank": 6,
-          "company_total_score": 9
+          "company_total_score": 11
         },
         {
           "company": "Johnson Controls",
@@ -884,7 +936,7 @@
           "matched_keywords": "CMMC",
           "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
           "company_rank": 6,
-          "company_total_score": 9
+          "company_total_score": 11
         },
         {
           "company": "Johnson Controls",
@@ -897,7 +949,7 @@
           "matched_keywords": "FedRAMP",
           "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
           "company_rank": 6,
-          "company_total_score": 9
+          "company_total_score": 11
         },
         {
           "company": "Johnson Controls",
@@ -910,7 +962,7 @@
           "matched_keywords": "new CTO",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
           "company_rank": 6,
-          "company_total_score": 9
+          "company_total_score": 11
         },
         {
           "company": "Johnson Controls",
@@ -923,7 +975,7 @@
           "matched_keywords": "AI-ready",
           "outreach_angle": "Liatrio helps enterprises move from AI pilots to production-scale AI. Offer an AI Strategy Session.",
           "company_rank": 6,
-          "company_total_score": 9
+          "company_total_score": 11
         },
         {
           "company": "Johnson Controls",
@@ -936,14 +988,27 @@
           "matched_keywords": "SAFe",
           "outreach_angle": "Liatrio coaches engineering teams to become high-performing. Offer a team enablement workshop.",
           "company_rank": 6,
-          "company_total_score": 9
+          "company_total_score": 11
+        },
+        {
+          "company": "Johnson Controls",
+          "liatrio_service_area": "Digital Transformation",
+          "headline": "Johnson Controls Hires Former TD Ameritrade CIO As The Company’s New CTO - Forbes",
+          "source": "Forbes",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOWkyeF9fY3BQSXU0VXlSX29FMTRSaVJDZUZQZDJ4V2gwX2dFaWt2Ym5KdklTZ2tKU0xJYjh3UDZickxBamo2alE5eWpYSlZnX0dxMjZVYTFsMnd6ejhDeU9fSnE2QzUwNXlrQ1VKVDN6THFaOGNWMmc2SWVOZjlXOVR4amtkWWFDb3JfWnpOOE1FSkZQZVBndmFOR3ZSMEgwVVNzQk54UXNUZGNrYTJrVmYxeXdyaXpGVWE0d1BCRQ?oc=5",
+          "published": "Mon, 17 May 2021 07:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "new CTO",
+          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
+          "company_rank": 6,
+          "company_total_score": 11
         }
       ]
     },
     {
       "rank": 7,
       "company": "SAIC",
-      "total_score": 9,
+      "total_score": 8,
       "leads": [
         {
           "company": "SAIC",
@@ -956,7 +1021,7 @@
           "matched_keywords": "IT modernization",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
           "company_rank": 7,
-          "company_total_score": 9
+          "company_total_score": 8
         },
         {
           "company": "SAIC",
@@ -969,7 +1034,7 @@
           "matched_keywords": "cloud migration",
           "outreach_angle": "Liatrio designs AI-ready cloud platforms. Offer a cloud migration assessment.",
           "company_rank": 7,
-          "company_total_score": 9
+          "company_total_score": 8
         },
         {
           "company": "SAIC",
@@ -982,7 +1047,7 @@
           "matched_keywords": "cloud migration",
           "outreach_angle": "Liatrio designs AI-ready cloud platforms. Offer a cloud migration assessment.",
           "company_rank": 7,
-          "company_total_score": 9
+          "company_total_score": 8
         },
         {
           "company": "SAIC",
@@ -995,7 +1060,7 @@
           "matched_keywords": "DevSecOps",
           "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
           "company_rank": 7,
-          "company_total_score": 9
+          "company_total_score": 8
         },
         {
           "company": "SAIC",
@@ -1008,7 +1073,7 @@
           "matched_keywords": "IT modernization",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
           "company_rank": 7,
-          "company_total_score": 9
+          "company_total_score": 8
         },
         {
           "company": "SAIC",
@@ -1021,7 +1086,7 @@
           "matched_keywords": "new CIO",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
           "company_rank": 7,
-          "company_total_score": 9
+          "company_total_score": 8
         },
         {
           "company": "SAIC",
@@ -1034,7 +1099,7 @@
           "matched_keywords": "IT modernization",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
           "company_rank": 7,
-          "company_total_score": 9
+          "company_total_score": 8
         },
         {
           "company": "SAIC",
@@ -1047,125 +1112,14 @@
           "matched_keywords": "IT modernization",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
           "company_rank": 7,
-          "company_total_score": 9
-        },
-        {
-          "company": "SAIC",
-          "liatrio_service_area": "Digital Transformation",
-          "headline": "USTRANSCOM Taps SAIC for IT Modernization Contract - Homeland Security Today",
-          "source": "Homeland Security Today",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM19LeGE5eGhtXzcybURUMG9LUHFuSm1FR0gwdzVLU0toT3hGVHhjcVJhUldndDNiTjNEYmFQSHg5dkZidjM2eEZ4OG9WaXNQakE2bEVyNlhsLWFQNEp4VDVjakJ6Zjc0a0hhU2NvUWxLLUoxZ1hBMnZBcDNvYkl1ejZkZXRJUmdzTlYyNDJldEx3T0hCTGpQbzdybnRYUQ?oc=5",
-          "published": "Mon, 09 Jan 2023 08:00:00 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "IT modernization",
-          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 7,
-          "company_total_score": 9
+          "company_total_score": 8
         }
       ]
     },
     {
       "rank": 8,
-      "company": "Honeywell",
-      "total_score": 7.5,
-      "leads": [
-        {
-          "company": "Honeywell",
-          "liatrio_service_area": "Digital Transformation",
-          "headline": "Mayo Clinic hires Honeywell Aerospace alumnus as new CIO - Post Bulletin",
-          "source": "Post Bulletin",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbTZBbXQ5RUplSll5Wng4VXdYZXdVUDdtbkdFZGZCWl82LXVWazJlZEpoU3Y1OGM5dFUxTGJrd3JGbGZveXlGbnFaVEcwZVFNdjFwZ2JlanZ3bHVxWkJSZ3NfMmZfOUIwRlduYzRUNE1hdzl5RjhJQlhCVmw3c0twU3hIc3hVOE14UUpCUUhFclAxSndkSlJZ?oc=5",
-          "published": "Tue, 18 Aug 2026 07:00:00 GMT",
-          "relevance_score": 1.5,
-          "matched_keywords": "new CIO",
-          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 8,
-          "company_total_score": 7.5
-        },
-        {
-          "company": "Honeywell",
-          "liatrio_service_area": "Enterprise AI",
-          "headline": "Stories of AI adoption: Honeywell uses agentic workflows for autonomous asset optimization - Smart Industry",
-          "source": "Smart Industry",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSjI3Ni1GWkRNcE05TkZWcjl2anhicXMtQ0RFRzJJT3B6akVnX1Y3NTdLX0pJQlh4bWt0TVBybGtxTUNzWGlBSUhHNDFhS1NqbExVNlZpWjRLdW9hQWdkMmJMRy14cXZvUHZ4aEg2bW1tSXVGaGxuMEdPUGlVREszck9mZENRZU1iM0p3RFV1aVAzRk9CQVo3QkFmY2k0c3JaaEx0VnU2TExVb1dXVVo5WXU3ajZUVkFpbWVaTUUycjYxSG1aUHl5NjBZNDZJa3UtRmJUWE9iTjcwWnNFRlYyNQ?oc=5",
-          "published": "Thu, 16 Jul 2026 07:00:00 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "AI adoption",
-          "outreach_angle": "Liatrio helps enterprises move from AI pilots to production-scale AI. Offer an AI Strategy Session.",
-          "company_rank": 8,
-          "company_total_score": 7.5
-        },
-        {
-          "company": "Honeywell",
-          "liatrio_service_area": "Enterprise AI",
-          "headline": "Honeywell Unveils Generative AI Tool: Maintenance Assist - MarketScale",
-          "source": "MarketScale",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYXgxWHU1MVp1c3ZqYWs1RnJ4VW5FY3V6SGlkRWtFanZEVEg3OWJUaXdwRHRaLU9wYVF1X3dVOUw0NUFvTnRHSVMtWE80ZjNEaVliTUloN3RhRWI0ZnJ1eFIyazZWOElqSnBKVHlLRFBGZm9yVko4RTJNYW1ETnM0TlNpN1M4WG9KOVg3NXZPeEo0WlQ5MUhXQ0JfT2xrTXR4a2xjVWVPTzdINjJhVkhzZEZiSVpPellSRllBcXNEcjY?oc=5",
-          "published": "Thu, 23 Jul 2026 07:00:00 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "generative AI",
-          "outreach_angle": "Liatrio helps enterprises move from AI pilots to production-scale AI. Offer an AI Strategy Session.",
-          "company_rank": 8,
-          "company_total_score": 7.5
-        },
-        {
-          "company": "Honeywell",
-          "liatrio_service_area": "Workforce Enablement",
-          "headline": "Safeguard uninterrupted supply chain continuity: How QMS software leads the way - Honeywell",
-          "source": "Honeywell",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZE9zVWdfSHgxNDhfR2czME9FZnQzVDBqZE5pdzRLQW1BMkZ3NE1WR2RNY1BJMHdVRUZHRmoySlVKRDl0bGNrYXJZdHBXczBRbHcxMlpRNVd4YjNrNnpJdkxhMlQ4RWZtcmJ1UFdQSFB2OTEzQW5mdkp6ZFNDYU1EYg?oc=5",
-          "published": "Sun, 15 Nov 2026 10:44:31 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "SAFe",
-          "outreach_angle": "Liatrio coaches engineering teams to become high-performing. Offer a team enablement workshop.",
-          "company_rank": 8,
-          "company_total_score": 7.5
-        },
-        {
-          "company": "Honeywell",
-          "liatrio_service_area": "Digital Transformation",
-          "headline": "Mayo Clinic taps new CIO as academic medical center doubles down on AI - Healthcare Dive",
-          "source": "Healthcare Dive",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeHJKRmJna0pGaVNsdkFacTVMam83ZGRTcmZWMTB4VVhhdzNodENVXzY2dGlPMFNyODhZWDFhVEdma2pXYkZ3WmpBaUZjNlpPS3pzUjNDTTBOTHU4aG1LZnFwYVB3NXVuM1o1VEJIUkkzZzJES3ZBZDhNRDlkR3NTZGx0OXF3OHhvcTlFMF9uQ2VEQlpkcno5RzRnWTRKNE9YQk9IcHBzTGNwbHNybTlJWnh3UVU?oc=5",
-          "published": "Wed, 19 Aug 2026 07:00:00 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "new CIO",
-          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 8,
-          "company_total_score": 7.5
-        },
-        {
-          "company": "Honeywell",
-          "liatrio_service_area": "Digital Transformation",
-          "headline": "A look at Honeywell’s digital transformation strategy - TechTarget",
-          "source": "TechTarget",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSkptNlRNV2l5SEF1U3JramJJZDVEZVlwVzZtTXlZOTVPQ3pxYl9CVzhyaFpTSUotSVdkV19aYTZuLTFHRV9RNWF4X0g5MG9uMDhxLUdiRnE1dFVCRzg4NEQzMkdBOVJmOG9yTkZnREUxR1U3aXhCeHlkYXBSVk5GbkJmV0w2TExWd2xLTDZfUDEzTi1rUE0w?oc=5",
-          "published": "Fri, 03 Dec 2021 08:00:00 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "digital transformation",
-          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 8,
-          "company_total_score": 7.5
-        },
-        {
-          "company": "Honeywell",
-          "liatrio_service_area": "Workforce Enablement",
-          "headline": "StarCRM moves from AWS to OCI, scales new markets, while improving developer productivity by 40% - Oracle Blogs",
-          "source": "Oracle Blogs",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaEpHbmx1MGw2Zl9PZUpWbHQ0UXhrbXdLLWdZWnhrZ3kxVHBTd09oTGlLUXlpX1hrYkJaMWxKWXJROWQtcFgtbWhDRHByejlnR0FZWU93cW5HQ0pXajE3dVlDeTJYWHM0bTA3NzRudDVWc1MwSFlncmJJZFRMQkFMdHlYMzE1Si1ucmZ1bjh0bkdRbzR6eFdkZjNpcU9TWk9BQ1hpdmJGUThDdWdpbDBjUUg1aDJpSFd1dGE3SGlLcHhMNWx4OEJPS193VTJsbkdhbU5zQ3VR?oc=5",
-          "published": "Tue, 31 May 2022 07:00:00 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "developer productivity",
-          "outreach_angle": "Liatrio coaches engineering teams to become high-performing. Offer a team enablement workshop.",
-          "company_rank": 8,
-          "company_total_score": 7.5
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "company": "Booz Allen Hamilton",
-      "total_score": 7,
+      "total_score": 8,
       "leads": [
         {
           "company": "Booz Allen Hamilton",
@@ -1177,8 +1131,8 @@
           "relevance_score": 2,
           "matched_keywords": "zero trust, enterprise modernization",
           "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
-          "company_rank": 9,
-          "company_total_score": 7
+          "company_rank": 8,
+          "company_total_score": 8
         },
         {
           "company": "Booz Allen Hamilton",
@@ -1190,8 +1144,21 @@
           "relevance_score": 1,
           "matched_keywords": "DevOps",
           "outreach_angle": "Liatrio builds internal developer platforms that accelerate delivery. Offer a DevOps maturity assessment.",
-          "company_rank": 9,
-          "company_total_score": 7
+          "company_rank": 8,
+          "company_total_score": 8
+        },
+        {
+          "company": "Booz Allen Hamilton",
+          "liatrio_service_area": "Application Modernization",
+          "headline": "Booz Allen Hamilton beats out 4 to win $743M US Air Force Enterprise Application Modernization & Migration contract - OrangeSlices AI",
+          "source": "OrangeSlices AI",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeTdONXNjOXhwRlFhejNiMGdRd21QNFdYejBLLUtaRElYNUU3cDg2SUd4bnJOamlMZmwtU2NjbHRzMEtHdjRwRWlXaG85bUQ2TGJXcm9QZ0cyUWZ3dmtqc3dzNXFEdW41U0h5cU1pUWh3NHNOUUxtUUNwUUw2UmdhaXMycTE2ZC1pdW9BelRCdTdhejFUVVI1WHM5Nmx1bDZHN3JxQkN2Zi15aFpQdW1FclNXdTRNWFJEZ2NHZFhVZmQ5NC13WDlB?oc=5",
+          "published": "Wed, 30 Apr 2025 07:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "application modernization",
+          "outreach_angle": "Liatrio turns legacy apps into cloud-native, AI-ready software. Offer a modernization roadmap.",
+          "company_rank": 8,
+          "company_total_score": 8
         },
         {
           "company": "Booz Allen Hamilton",
@@ -1203,8 +1170,8 @@
           "relevance_score": 1,
           "matched_keywords": "zero trust",
           "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
-          "company_rank": 9,
-          "company_total_score": 7
+          "company_rank": 8,
+          "company_total_score": 8
         },
         {
           "company": "Booz Allen Hamilton",
@@ -1216,8 +1183,8 @@
           "relevance_score": 1,
           "matched_keywords": "IT modernization",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 9,
-          "company_total_score": 7
+          "company_rank": 8,
+          "company_total_score": 8
         },
         {
           "company": "Booz Allen Hamilton",
@@ -1229,8 +1196,8 @@
           "relevance_score": 1,
           "matched_keywords": "IT modernization",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
-          "company_rank": 9,
-          "company_total_score": 7
+          "company_rank": 8,
+          "company_total_score": 8
         },
         {
           "company": "Booz Allen Hamilton",
@@ -1242,80 +1209,152 @@
           "relevance_score": 1,
           "matched_keywords": "IT modernization",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
+          "company_rank": 8,
+          "company_total_score": 8
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "company": "Honeywell",
+      "total_score": 6.5,
+      "leads": [
+        {
+          "company": "Honeywell",
+          "liatrio_service_area": "Digital Transformation",
+          "headline": "Mayo Clinic hires Honeywell Aerospace alumnus as new CIO - Post Bulletin",
+          "source": "Post Bulletin",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbTZBbXQ5RUplSll5Wng4VXdYZXdVUDdtbkdFZGZCWl82LXVWazJlZEpoU3Y1OGM5dFUxTGJrd3JGbGZveXlGbnFaVEcwZVFNdjFwZ2JlanZ3bHVxWkJSZ3NfMmZfOUIwRlduYzRUNE1hdzl5RjhJQlhCVmw3c0twU3hIc3hVOE14UUpCUUhFclAxSndkSlJZ?oc=5",
+          "published": "Tue, 18 Aug 2026 07:00:00 GMT",
+          "relevance_score": 1.5,
+          "matched_keywords": "new CIO",
+          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
           "company_rank": 9,
-          "company_total_score": 7
+          "company_total_score": 6.5
+        },
+        {
+          "company": "Honeywell",
+          "liatrio_service_area": "Enterprise AI",
+          "headline": "Stories of AI adoption: Honeywell uses agentic workflows for autonomous asset optimization - Smart Industry",
+          "source": "Smart Industry",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSjI3Ni1GWkRNcE05TkZWcjl2anhicXMtQ0RFRzJJT3B6akVnX1Y3NTdLX0pJQlh4bWt0TVBybGtxTUNzWGlBSUhHNDFhS1NqbExVNlZpWjRLdW9hQWdkMmJMRy14cXZvUHZ4aEg2bW1tSXVGaGxuMEdPUGlVREszck9mZENRZU1iM0p3RFV1aVAzRk9CQVo3QkFmY2k0c3JaaEx0VnU2TExVb1dXVVo5WXU3ajZUVkFpbWVaTUUycjYxSG1aUHl5NjBZNDZJa3UtRmJUWE9iTjcwWnNFRlYyNQ?oc=5",
+          "published": "Thu, 16 Jul 2026 07:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "AI adoption",
+          "outreach_angle": "Liatrio helps enterprises move from AI pilots to production-scale AI. Offer an AI Strategy Session.",
+          "company_rank": 9,
+          "company_total_score": 6.5
+        },
+        {
+          "company": "Honeywell",
+          "liatrio_service_area": "Enterprise AI",
+          "headline": "Honeywell Unveils Generative AI Tool: Maintenance Assist - MarketScale",
+          "source": "MarketScale",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYXgxWHU1MVp1c3ZqYWs1RnJ4VW5FY3V6SGlkRWtFanZEVEg3OWJUaXdwRHRaLU9wYVF1X3dVOUw0NUFvTnRHSVMtWE80ZjNEaVliTUloN3RhRWI0ZnJ1eFIyazZWOElqSnBKVHlLRFBGZm9yVko4RTJNYW1ETnM0TlNpN1M4WG9KOVg3NXZPeEo0WlQ5MUhXQ0JfT2xrTXR4a2xjVWVPTzdINjJhVkhzZEZiSVpPellSRllBcXNEcjY?oc=5",
+          "published": "Thu, 23 Jul 2026 07:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "generative AI",
+          "outreach_angle": "Liatrio helps enterprises move from AI pilots to production-scale AI. Offer an AI Strategy Session.",
+          "company_rank": 9,
+          "company_total_score": 6.5
+        },
+        {
+          "company": "Honeywell",
+          "liatrio_service_area": "Digital Transformation",
+          "headline": "Mayo Clinic taps new CIO as academic medical center doubles down on AI - Healthcare Dive",
+          "source": "Healthcare Dive",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeHJKRmJna0pGaVNsdkFacTVMam83ZGRTcmZWMTB4VVhhdzNodENVXzY2dGlPMFNyODhZWDFhVEdma2pXYkZ3WmpBaUZjNlpPS3pzUjNDTTBOTHU4aG1LZnFwYVB3NXVuM1o1VEJIUkkzZzJES3ZBZDhNRDlkR3NTZGx0OXF3OHhvcTlFMF9uQ2VEQlpkcno5RzRnWTRKNE9YQk9IcHBzTGNwbHNybTlJWnh3UVU?oc=5",
+          "published": "Wed, 19 Aug 2026 07:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "new CIO",
+          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
+          "company_rank": 9,
+          "company_total_score": 6.5
+        },
+        {
+          "company": "Honeywell",
+          "liatrio_service_area": "Digital Transformation",
+          "headline": "A look at Honeywell’s digital transformation strategy - TechTarget",
+          "source": "TechTarget",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSkptNlRNV2l5SEF1U3JramJJZDVEZVlwVzZtTXlZOTVPQ3pxYl9CVzhyaFpTSUotSVdkV19aYTZuLTFHRV9RNWF4X0g5MG9uMDhxLUdiRnE1dFVCRzg4NEQzMkdBOVJmOG9yTkZnREUxR1U3aXhCeHlkYXBSVk5GbkJmV0w2TExWd2xLTDZfUDEzTi1rUE0w?oc=5",
+          "published": "Fri, 03 Dec 2021 08:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "digital transformation",
+          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
+          "company_rank": 9,
+          "company_total_score": 6.5
+        },
+        {
+          "company": "Honeywell",
+          "liatrio_service_area": "Workforce Enablement",
+          "headline": "StarCRM moves from AWS to OCI, scales new markets, while improving developer productivity by 40% - Oracle Blogs",
+          "source": "Oracle Blogs",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaEpHbmx1MGw2Zl9PZUpWbHQ0UXhrbXdLLWdZWnhrZ3kxVHBTd09oTGlLUXlpX1hrYkJaMWxKWXJROWQtcFgtbWhDRHByejlnR0FZWU93cW5HQ0pXajE3dVlDeTJYWHM0bTA3NzRudDVWc1MwSFlncmJJZFRMQkFMdHlYMzE1Si1ucmZ1bjh0bkdRbzR6eFdkZjNpcU9TWk9BQ1hpdmJGUThDdWdpbDBjUUg1aDJpSFd1dGE3SGlLcHhMNWx4OEJPS193VTJsbkdhbU5zQ3VR?oc=5",
+          "published": "Tue, 31 May 2022 07:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "developer productivity",
+          "outreach_angle": "Liatrio coaches engineering teams to become high-performing. Offer a team enablement workshop.",
+          "company_rank": 9,
+          "company_total_score": 6.5
         }
       ]
     },
     {
       "rank": 10,
-      "company": "Baker Hughes",
-      "total_score": 6.5,
+      "company": "Cummins",
+      "total_score": 5,
       "leads": [
         {
-          "company": "Baker Hughes",
-          "liatrio_service_area": "Enterprise AI",
-          "headline": "Building Trust: Why AI Governance Is the Make-or-Break Factor for Industrial AI - Baker Hughes",
-          "source": "Baker Hughes",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSjUzb0ZTV1RHYTg4SjhtaWQwQWx3NnBaUWtONWRoRDFyY2pIdHJQcHk0RURzY2dKTkpKam5acWlBZ2JSLUFxWlRwSmloWUFZWDhpSHk4VHhtQXNEbV9yYktfMEs1azBBbEdEZzVjNGdzdGVjeUJCSWxyU3lDUHRQckE0WjhqcTdhdF91YXptZGJGcDRYX1FXVmZGVTY3cmJoWDdCU1REZFJmUQ?oc=5",
-          "published": "Mon, 08 Jun 2026 03:13:37 GMT",
-          "relevance_score": 1.5,
-          "matched_keywords": "AI governance",
-          "outreach_angle": "Liatrio helps enterprises move from AI pilots to production-scale AI. Offer an AI Strategy Session.",
-          "company_rank": 10,
-          "company_total_score": 6.5
-        },
-        {
-          "company": "Baker Hughes",
-          "liatrio_service_area": "Enterprise AI",
-          "headline": "EPAM and Baker Hughes Collaborate to Transform the Energy Sector Leveraging Advanced AI Implementations - EPAM",
-          "source": "EPAM",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbmVGdmFtWkJYZ1N1dzBlN0Q0SHk2ZXdSOGMxYXBFVkk2SGtfUXN0WVBYLTVJMWZZVzVmUDBIMzVrSjNfM1RSNFBkcFF6blduWmlpV0hHcnpFOGJrMkNocHJtU1lVRXVmSnBleUs0cFRxcDZ4ejVkSklHX0p3ZVR3cUw5UnB3bEw0WHBtMk5GQmJRQ052OVhZcTg0eDhkaHRVTFQyaHRfeGJLZG42Nmg2VE5kb285dHVOVVhUcHAzYkNHVFdoVm1QRjhSRU4yZDFodWIzNFdTSHNpRFk5cm1qOXFiR2dnVnVObDVyV25wWkQ?oc=5",
-          "published": "Sat, 01 Feb 2025 08:00:00 GMT",
-          "relevance_score": 1.5,
-          "matched_keywords": "AI implementation",
-          "outreach_angle": "Liatrio helps enterprises move from AI pilots to production-scale AI. Offer an AI Strategy Session.",
-          "company_rank": 10,
-          "company_total_score": 6.5
-        },
-        {
-          "company": "Baker Hughes",
-          "liatrio_service_area": "Security & Compliance",
-          "headline": "Xona Platform v5.4.2 centralizes secure access, expands zero trust access, unifies policy enforcement - Industrial Cyber",
-          "source": "Industrial Cyber",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWVVVeWc5NTcxWmthYU1zX09mZXdzNUY2UG5jTVRMejJ4Z2E0S21NSUtDeEE3WmJvV1hLQUJwWmNuN0FabHpUTmpzRHZMTmhJZzkxYzBrc295cGZPc2VlYi1qOEYwVTBta09LLV9kQ0EwdUxSWG5aWUlIOEVYNDRWWnFBUzlQTS1hOThhZV95U04tUXpqaTRKeDVmazNjcTRUYlpwY2hlNWhSY1FXcEdrUlY3QjJxa0pUZHBENUp0UEYtdUtuR2poZG43ZWs?oc=5",
-          "published": "Tue, 05 Aug 2025 07:00:00 GMT",
-          "relevance_score": 1.5,
-          "matched_keywords": "zero trust",
-          "outreach_angle": "Liatrio integrates security into the software delivery pipeline. Offer a DevSecOps assessment.",
-          "company_rank": 10,
-          "company_total_score": 6.5
-        },
-        {
-          "company": "Baker Hughes",
+          "company": "Cummins",
           "liatrio_service_area": "Digital Transformation",
-          "headline": "Digital transformation in asset-heavy industries - Baker Hughes",
-          "source": "Baker Hughes",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQkVOR1R4WlJ3dWoyb0ZQYWRrTWluWEowTllmRklWUFhPdWdNOFJWRTRKdzdlZ0MzempmM2ZxVEJCNkI1bnREYVdZd2xrRERzdnNCdVhFcHk1blhBLUQ1eFg1REZLZzZ0ODdHZUNJcnZLTFF5QWtJVE44Q0dnbFF2dk9aMVUxaHBEWUE?oc=5",
-          "published": "Tue, 10 Mar 2026 20:56:08 GMT",
+          "headline": "Cummins Names New CTO - Heavy Duty Trucking",
+          "source": "Heavy Duty Trucking",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zc0l4ZnZIc1NyTkdlRl85NFp3T0tMUXZPNG15bFB0dW56T0gxOTcwOXZ0cUQtNzdub09SOERpY3VwWFh6Q3RuYmZ6U0JDbDgxU2VUVm1mZnNkeGFVVWFJYVc5aVloZw?oc=5",
+          "published": "Wed, 01 Apr 2026 07:00:00 GMT",
+          "relevance_score": 2,
+          "matched_keywords": "new CTO, names new CTO",
+          "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
+          "company_rank": 10,
+          "company_total_score": 5
+        },
+        {
+          "company": "Cummins",
+          "liatrio_service_area": "Application Modernization",
+          "headline": "From Cloud Native to AI Native: Redefining the Next-Generation Core Network - aapnews.aap.com.au",
+          "source": "aapnews.aap.com.au",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkUXhrWTJoOFZnaWUtQ0NpQ1B3WnVyeVNSQ2hVMThybktLcGJPLWtMX05ibHF6ZTY3ZG1qSGZ5N19BaFFPYU0waXJ5WUR0QnUzNmNrZEVQNlJGTEFGVWZLcHNPTHdiaVJiZzFJbg?oc=5",
+          "published": "Wed, 16 Dec 2026 01:41:44 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "cloud native",
+          "outreach_angle": "Liatrio turns legacy apps into cloud-native, AI-ready software. Offer a modernization roadmap.",
+          "company_rank": 10,
+          "company_total_score": 5
+        },
+        {
+          "company": "Cummins",
+          "liatrio_service_area": "Application Modernization",
+          "headline": "Cloud Native Users Struggle to Achieve Benefits, Report Says - The New Stack",
+          "source": "The New Stack",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHFEQXpGVGJyZkttZWxrSFNtc1ZoQWlOVGtWR25GLURwSDNyaXN0TEpQM0JWWFVHX0JxSHg0YUl1RHp3VkZFYXAxMlZ2LU1FTF9tT1NVanhGX25mNHQ1elVVU3JMVzM3YWtTX3BwX1dnVXNVbHdqWUs4eFdHSGZpYmg1LUZUY1pQWGxZ?oc=5",
+          "published": "Tue, 28 Nov 2023 08:00:00 GMT",
+          "relevance_score": 1,
+          "matched_keywords": "cloud native",
+          "outreach_angle": "Liatrio turns legacy apps into cloud-native, AI-ready software. Offer a modernization roadmap.",
+          "company_rank": 10,
+          "company_total_score": 5
+        },
+        {
+          "company": "Cummins",
+          "liatrio_service_area": "Digital Transformation",
+          "headline": "Digital Transformation - The biggest AI choice today: open or walled gardens - Business Reporter",
+          "source": "Business Reporter",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU3RUQWYtY2VVWXVUSVRud2ZwczZjeG9HbU13M29xa1NhOTk0QkIzS19qZ2RwaWdLaHRXcTc5Q0xrOFVJNFphRXZlYTFCZmVJYllzZkVweVJ6NlRCVlAyV3Z3WDdoVGJhTFkwZWxXd09yVnQybmo2alBTRlZLS0pQMzBPcnVxeU9CajZ4U3B6TmVTUVhUS19YdUdaVU9qeU9KZUZoRThxUnBmWkJZNUE?oc=5",
+          "published": "Mon, 15 Jun 2026 07:00:00 GMT",
           "relevance_score": 1,
           "matched_keywords": "digital transformation",
           "outreach_angle": "Liatrio drives holistic transformation across people, process, and technology. Reference the leadership change and offer a strategy session.",
           "company_rank": 10,
-          "company_total_score": 6.5
-        },
-        {
-          "company": "Baker Hughes",
-          "liatrio_service_area": "Strategic Signal",
-          "headline": "Baker Hughes Wins CP2 LNG Expansion Technology Contract - Pipeline and Gas Journal",
-          "source": "Pipeline and Gas Journal",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTDJ3dGZIRE5aQ0RtY1Ewc3pqeGUzdW56eG9mUC1DRG1NaDZzclJfNUVxZzE4MHphRF9PcGROWERZWF8ycmc0V19nbFVEYml1STRHSXZ0MEFlbjlmcDYxcDdrcWh1aFlDUElhamp1R282dGd0blVrVkNkbEpkNl9yRHFNUW1QNEVoa1AxUWJPdzljUEkxaUpr?oc=5",
-          "published": "Tue, 28 Jul 2026 07:00:00 GMT",
-          "relevance_score": 1,
-          "matched_keywords": "expansion",
-          "outreach_angle": "Company is investing in technology. Position Liatrio as their transformation partner.",
-          "company_rank": 10,
-          "company_total_score": 6.5
+          "company_total_score": 5
         }
       ]
     }
